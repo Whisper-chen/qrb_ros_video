@@ -1,4 +1,4 @@
-ros-jazzy-qrb-ros-video (0.1.7) noble; urgency=medium
+ros-lyrical-qrb-ros-video (0.1.7) resolute; urgency=medium
 
   * Update usage and installation instructions in README.md
   * Add clang-format file for coding style
@@ -12,15 +12,15 @@ ros-jazzy-qrb-ros-video (0.1.7) noble; urgency=medium
 
  -- Jean Xiao <jianxiao@qti.qualcomm.com>  Wed, 25 Sep 2025 12:00:00 +0000
 
-ros-jazzy-qrb-ros-video (0.1.1) noble; urgency=medium
+ros-lyrical-qrb-ros-video (0.1.1) resolute; urgency=medium
 
-  * Add ros-jazzy-qrb-ros-video-test package
+  * Add ros-lyrical-qrb-ros-video-test package
   * Include test utilities and components for video validation
   * Provide ImageReader, ImageWriter, CompressedReader, CompressedWriter nodes
 
  -- Jean Xiao <jianxiao@qti.qualcomm.com>  Thu, 16 Jan 2025 12:00:00 +0000
 
-ros-jazzy-qrb-ros-video (0.1.0) noble; urgency=medium
+ros-lyrical-qrb-ros-video (0.1.0) resolute; urgency=medium
 
   * Initial release of QRB ROS Video package
   * Video encoding and decoding ROS 2 nodes

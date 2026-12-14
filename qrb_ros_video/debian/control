@@ -1,4 +1,4 @@
-Source: ros-jazzy-qrb-ros-video
+Source: ros-lyrical-qrb-ros-video
 Section: misc
 Priority: optional
 Maintainer: Jean Xiao <jianxiao@qti.qualcomm.com>
@@ -6,12 +6,12 @@ Build-Depends: debhelper-compat (= 13),
                cmake (>= 3.8),
                pkg-config,
                libqrb-video-v4l2-dev,
-               ros-jazzy-std-msgs,
-               ros-jazzy-sensor-msgs,
-               ros-jazzy-rclcpp,
-               ros-jazzy-rclcpp-components,
-               ros-jazzy-qrb-ros-transport-image-type,
-               ros-jazzy-ament-cmake-auto,
+               ros-lyrical-std-msgs,
+               ros-lyrical-sensor-msgs,
+               ros-lyrical-rclcpp,
+               ros-lyrical-rclcpp-components,
+               ros-lyrical-qrb-ros-transport-image-type,
+               ros-lyrical-ament-cmake-auto,
                libgstreamer1.0-dev,
                libgstreamer-plugins-base1.0-dev
 Standards-Version: 4.6.0
@@ -19,27 +19,26 @@ Homepage: https://github.com/qualcomm-qrb-ros/qrb-ros-video
 Vcs-Git: https://github.com/qualcomm-qrb-ros/qrb-ros-video.git
 Vcs-Browser: https://github.com/qualcomm-qrb-ros/qrb-ros-video
 
-Package: ros-jazzy-qrb-ros-video
+Package: ros-lyrical-qrb-ros-video
 Architecture: any
-Recommends: gstreamer1.0-plugins-good
 Depends: ${shlibs:Depends},
          ${misc:Depends},
          libqrb-video-v4l2-1,
-         ros-jazzy-std-msgs,
-         ros-jazzy-sensor-msgs,
-         ros-jazzy-rclcpp,
-         ros-jazzy-rclcpp-components,
-         ros-jazzy-qrb-ros-transport-image-type
+         ros-lyrical-std-msgs,
+         ros-lyrical-sensor-msgs,
+         ros-lyrical-rclcpp,
+         ros-lyrical-rclcpp-components,
+         ros-lyrical-qrb-ros-transport-image-type
 Description: QRB ROS Video Package
  ROS 2 package providing video encoding and decoding nodes for Qualcomm
  Robotics platforms. Includes components for hardware-accelerated video
  processing using V4L2 codecs.
 
-Package: ros-jazzy-qrb-ros-video-test
+Package: ros-lyrical-qrb-ros-video-test
 Architecture: any
 Depends: ${shlibs:Depends},
          ${misc:Depends},
-         ros-jazzy-qrb-ros-video,
+         ros-lyrical-qrb-ros-video,
          gstreamer1.0-plugins-base,
          gstreamer1.0-plugins-good,
          gstreamer1.0-plugins-bad,
